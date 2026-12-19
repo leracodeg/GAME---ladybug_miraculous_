@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paris salva — Ladybug</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="result-page victory-page">
+  <main class="result-card">
+    <div class="result-emoji">🐞✨</div>
+    <p class="eyebrow">MISSÃO CUMPRIDA</p>
+    <h1>Paris está salva!</h1>
+    <h2>Você foi incrível, heroína!</h2>
+    <p>Ladybug e Cat Noir comemoram mais uma vitória graças a você.</p>
+    <div class="final-score">Pontuação final: <strong id="score">0</strong></div>
+    <a class="main-button" href="index.html">Jogar novamente ↻</a>
+  </main>
+  <script>document.getElementById('score').textContent = sessionStorage.getItem('ladybugScore') || '0';</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d7193f">
+  <title>Ladybug — Missão Paris</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="home-page">
+  <main class="home-card">
+    <div class="brand-mark">🐞</div>
+    <p class="eyebrow">MIRACULOUS • MISSÃO PARIS</p>
+    <h1>Ladybug <span>×</span> Cat Noir</h1>
+    <h2>Salve Paris dos vilões!</h2>
+    <p class="intro">Ajude a Ladybug a capturar os vilões akumatizados antes que eles escapem. Mire, clique e faça sua pontuação!</p>
+
+    <div class="heroes" aria-label="Ladybug e Cat Noir">
+      <span>🐞</span><span>🐈‍⬛</span>
+    </div>
+
+    <label for="nivel">Escolha a dificuldade</label>
+    <select id="nivel">
+      <option value="normal">Normal — para começar</option>
+      <option value="dificil">Difícil — mais rápido</option>
+      <option value="heroico">Heroico — desafio máximo</option>
+    </select>
+    <button class="main-button" type="button" onclick="iniciarJogo()">Começar missão <span>➜</span></button>
+    <p class="tip">Dica: cada vilão capturado vale 10 pontos. O vilão especial vale 20!</p>
+  </main>
+  <footer>Uma aventura de heróis em Paris ✨</footer>
+  <script>
+    function iniciarJogo() {
+      const nivel = document.getElementById('nivel').value;
+      window.location.href = 'app.html?' + encodeURIComponent(nivel);
+    }
+  </script>
+</body>
+</html>

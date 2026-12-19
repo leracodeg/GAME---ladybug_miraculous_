@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Missão encerrada — Ladybug</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="result-page">
+  <main class="result-card">
+    <div class="result-emoji">💔</div>
+    <p class="eyebrow">MISSÃO PARIS</p>
+    <h1>Oh, não!</h1>
+    <h2>Os vilões escaparam...</h2>
+    <p>Não desista, heroína! Paris ainda precisa de você.</p>
+    <div class="final-score">Sua pontuação: <strong id="score">0</strong></div>
+    <a class="main-button" href="index.html">Tentar novamente ↻</a>
+  </main>
+  <script>document.getElementById('score').textContent = sessionStorage.getItem('ladybugScore') || '0';</script>
+</body>
+</html>

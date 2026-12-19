@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d7193f">
+  <title>Missão Paris — Ladybug</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="jogo.js" defer></script>
+</head>
+<body class="game-page">
+  <header class="game-hud">
+    <a class="small-brand" href="index.html" aria-label="Voltar ao início">🐞 <span>MISSÃO PARIS</span></a>
+    <div class="hud-item"><small>PONTOS</small><strong id="pontuacao">0</strong></div>
+    <div class="hud-item"><small>TEMPO</small><strong><span id="cronometro">60</span>s</strong></div>
+    <div class="hud-item lives"><small>VIDAS</small><strong id="vidas">❤️❤️❤️</strong></div>
+  </header>
+
+  <main class="arena" id="arena">
+    <div class="city-glow"></div>
+    <div class="mission-note">
+      <strong>Capture os vilões!</strong>
+      <span>Toque ou clique neles antes que escapem.</span>
+    </div>
+    <div class="hero-badge">🐞</div>
+    <div id="alvo-layer" aria-live="polite"></div>
+    <div class="arena-bottom"><span>PARIS ESTÁ CONTANDO COM VOCÊ!</span> 🗼</div>
+  </main>
+  <div class="mobile-hint">Toque nos vilões para capturá-los!</div>
+</body>
+</html>
